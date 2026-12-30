@@ -1,6 +1,6 @@
 Gem::Specification.new do |spec|
   spec.name          = "gikyapi"
-  spec.version       = "1.0.1"
+  spec.version       = "1.0.2"
   spec.authors       = ["Giky API"]
   spec.email         = ["support@gikyapi.com"]
   spec.summary       = "Official zero-dependency Ruby SDK for Giky API (gikyapi.com)"
